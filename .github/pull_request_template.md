@@ -15,7 +15,6 @@ Closes #<issue>
 - [ ] `uv run pre-commit run --all-files` passes locally
 - [ ] `plugin.yaml` regenerated (`uv run python -m horae_obsidian --manifest > plugin.yaml`) if tools or permissions changed
 - [ ] Fixtures in `tests/fixtures/` are synthetic (no personal data, no secret)
-- [ ] Commits carry `Graft-Agent`, `Graft-Model` and `Graft-Task` trailers
 
 ## Declared additions
 
